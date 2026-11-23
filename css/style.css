@@ -788,3 +788,9 @@ dialog.info::backdrop { background: rgba(14,47,31,.45); }
 .src-fold .src-body { padding: 4px 26px 22px; }
 @media (max-width: 760px) { .src-fold .src-body { padding: 2px 20px 18px; } }
 .src-fold .src-list li, .src-fold .src-list li:first-child { border-top: 0; border-bottom: 1px solid var(--line); padding: 10px 0; }
+
+/* 지도 위 안내: 약국 방문 전 전화 */
+.finder-note { display: flex; gap: 12px; align-items: flex-start; margin: 0 0 24px; padding: 16px 18px; border-radius: 16px; background: var(--leaf); color: #2b3b31; font-size: 14.5px; line-height: 1.75; }
+.finder-note i { flex: none; font-size: 22px; color: var(--green); margin-top: 2px; }
+.finder-note b { color: var(--ink); }
+@media (max-width: 760px) { .finder-note { font-size: 14px; padding: 14px 15px; margin-bottom: 18px; } .finder-note i { font-size: 20px; } }
